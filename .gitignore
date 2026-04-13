@@ -1,0 +1,5 @@
+*.tar.gz
+*.zip
+*.mp4
+data/
+weights/

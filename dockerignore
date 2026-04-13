@@ -1,0 +1,27 @@
+# weights 太大，不要打包
+Fast-FoundationStereo/weights/
+*.pth
+*.ckpt
+
+# 資料檔案
+*.mcap
+*.npy
+*.mp4
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Git
+.git/
+.gitignore
+
+# 其他
+*.log
+frames/
+depth_frames/
+recording*/
